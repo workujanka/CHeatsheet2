@@ -1,2 +1,2 @@
-# CHeatsheet2
+# Cheatsheet2
 Short notes
